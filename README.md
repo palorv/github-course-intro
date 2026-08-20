@@ -1,1 +1,1 @@
-# github-course-intro
+# Welcome to the GitHub Course Introduction
